@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FineWeb-Edu GPT · 71M</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#0c0e14; --panel:#151823; --panel2:#1c2030; --line:#272c3d;
+    --ink:#e8ebf2; --mut:#9aa3b8; --acc:#6ea8fe; --acc2:#8b6efe; --good:#5ad6a0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#1a1f30 0%,var(--bg) 60%);
+       color:var(--ink);font:15px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 22px 80px}
+  header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+  h1{font-size:30px;margin:0;letter-spacing:-.5px}
+  .tag{font-size:12px;color:var(--acc);border:1px solid var(--line);border-radius:999px;
+       padding:3px 10px;background:#121626}
+  .sub{color:var(--mut);margin:2px 0 26px;max-width:760px}
+  .chips{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+  .chip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:120px}
+  .chip .v{font-size:22px;font-weight:650;letter-spacing:-.3px}
+  .chip .k{font-size:12px;color:var(--mut);margin-top:2px}
+  .chip .v.good{color:var(--good)}
+  .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+  @media(max-width:880px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .card h2{font-size:15px;margin:0 0 14px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+  textarea{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+           color:var(--ink);padding:12px 14px;font:14px/1.5 inherit;resize:vertical;min-height:80px}
+  textarea:focus{outline:none;border-color:var(--acc)}
+  .controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+  .ctl label{font-size:12px;color:var(--mut);display:flex;justify-content:space-between}
+  .ctl input[type=range]{width:100%;accent-color:var(--acc)}
+  .row{display:flex;gap:12px;align-items:center;margin-top:4px}
+  button{background:linear-gradient(135deg,var(--acc),var(--acc2));border:0;color:#0a0c12;
+         font-weight:700;border-radius:12px;padding:12px 22px;cursor:pointer;font-size:14px}
+  button:disabled{opacity:.5;cursor:wait}
+  .out{margin-top:16px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+       padding:16px;min-height:120px;white-space:pre-wrap;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+  .out .prompt{color:var(--acc)}
+  .muted{color:var(--mut);font-size:13px}
+  .arch{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .pill{font-size:12px;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--mut)}
+  .note{font-size:12.5px;color:var(--mut);margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--good);margin-right:6px}
+  .full{grid-column:1/-1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>FineWeb-Edu GPT</h1>
+    <span class="tag">71M params · trained from scratch</span>
+  </header>
+  <p class="sub">A small decoder-only language model pretrained from scratch on the FineWeb-Edu
+  corpus. This page showcases its training benchmarks and lets you query it live. It's a
+  deliberately compact model — fluent English, not a factual oracle.</p>
+
+  <div class="chips" id="chips"></div>
+
+  <div class="grid">
+    <!-- PLAYGROUND -->
+    <div class="card">
+      <h2>Playground</h2>
+      <textarea id="prompt" placeholder="Type a prompt… e.g. 'The history of the printing press began'">The most important discovery in science was</textarea>
+      <div class="controls">
+        <div class="ctl"><label>Length <span id="lLen">48</span></label>
+          <input id="len" type="range" min="20" max="300" value="48"></div>
+        <div class="ctl"><label>Temperature <span id="lTemp">0.4</span></label>
+          <input id="temp" type="range" min="0.1" max="1.4" step="0.05" value="0.4"></div>
+        <div class="ctl"><label>Top-k <span id="lTopk">50</span></label>
+          <input id="topk" type="range" min="0" max="200" value="50"></div>
+        <div class="ctl"><label>Repetition penalty <span id="lRep">1.3</span></label>
+          <input id="rep" type="range" min="1.0" max="2.0" step="0.05" value="1.3"></div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <label class="muted" style="display:flex;align-items:center;gap:7px;cursor:pointer">
+          <input id="web" type="checkbox" style="accent-color:var(--acc)"> Use web context
+        </label>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <input id="curl" type="text" placeholder="Optional: paste a URL to read for context"
+          style="flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:9px 12px;font:13px/1.4 inherit">
+      </div>
+      <div class="row">
+        <button id="go">Generate</button>
+        <span class="muted" id="status"></span>
+      </div>
+      <div class="out" id="out"><span class="muted">Output will appear here.</span></div>
+      <div class="muted" id="src" style="margin-top:8px;font-size:12px;word-break:break-all"></div>
+    </div>
+
+    <!-- BENCHMARKS -->
+    <div class="card">
+      <h2>Training curve</h2>
+      <canvas id="chart" height="200"></canvas>
+      <p class="muted" style="margin-top:12px"><span class="dot"></span>Validation cross-entropy fell
+      from <b>12.34</b> at init to <b id="fv">3.49</b> — a clean, monotonic curve with no divergence.</p>
+    </div>
+
+    <!-- ARCHITECTURE -->
+    <div class="card full">
+      <h2>How it was built</h2>
+      <p class="muted" style="margin-top:0">Modern GPT recipe, trained with the Muon optimizer on high-quality
+      educational web text. Architecture and training setup:</p>
+      <div class="arch" id="arch"></div>
+      <div class="note">Honest scope: at 71M parameters and ~0.7B training tokens this sits below the
+      GPT-2 (124M) tier — it models grammar and topic structure well, but is not factual and can repeat
+      under low temperature. More tokens or parameters is the path to a stronger model.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const bind=(s,l,f=(v)=>v)=>{const e=$(s),t=$(l);e.oninput=()=>t.textContent=f(e.value);};
+bind('len','lLen'); bind('temp','lTemp'); bind('topk','lTopk'); bind('rep','lRep');
+
+async function load(){
+  const b=await (await fetch('/api/benchmarks')).json();
+  let info={device:'?'}; try{info=await (await fetch('/api/info')).json();}catch(e){}
+  $('fv').textContent=b.final_val.toFixed(2);
+  const chips=[
+    ['Parameters', b.params_m+'M'],
+    ['Training tokens', b.tokens_b+'B'],
+    ['Val cross-entropy', b.final_val.toFixed(2), true],
+    ['Train time', b.minutes+' min'],
+    ['Peak throughput', Math.round(b.peak_toks/1000)+'K tok/s'],
+    ['Running on', (info.device||'cpu').toUpperCase()],
+  ];
+  $('chips').innerHTML=chips.map(c=>
+    `<div class="chip"><div class="v ${c[2]?'good':''}">${c[1]}</div><div class="k">${c[0]}</div></div>`).join('');
+  const arch=[b.architecture.split(' with ')[1]||b.architecture, b.optimizer, b.dataset, b.hardware,
+              b.n_layer+' layers', b.n_embd+' width', b.n_head+' heads', b.context+' ctx'];
+  $('arch').innerHTML=arch.map(a=>`<span class="pill">${a}</span>`).join('');
+
+  new Chart($('chart'),{type:'line',
+    data:{labels:b.steps_loss,
+      datasets:[
+        {label:'train loss',data:b.steps_loss.map((s,i)=>({x:s,y:b.loss[i]})),
+         borderColor:'#5566aa',borderWidth:1,pointRadius:0,tension:.25},
+        {label:'val loss',data:b.steps_val.map((s,i)=>({x:s,y:b.val[i]})),
+         borderColor:'#6ea8fe',borderWidth:2.5,pointRadius:0,tension:.25},
+      ]},
+    options:{parsing:false,plugins:{legend:{labels:{color:'#9aa3b8',boxWidth:12}}},
+      scales:{x:{type:'linear',title:{display:true,text:'step',color:'#9aa3b8'},
+                 ticks:{color:'#9aa3b8'},grid:{color:'#23283a'}},
+              y:{ticks:{color:'#9aa3b8'},grid:{color:'#23283a'}}}}});
+}
+load();
+
+$('go').onclick=async()=>{
+  const btn=$('go'), out=$('out'), st=$('status'), src=$('src');
+  const prompt=$('prompt').value;
+  const web=$('web').checked, curl=$('curl').value.trim();
+  btn.disabled=true; st.textContent=(web||curl)?'fetching + generating…':'generating…';
+  out.innerHTML='<span class="muted">…</span>'; src.textContent='';
+  try{
+    const r=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({prompt,max_new:+$('len').value,temp:+$('temp').value,
+        top_k:+$('topk').value,rep_pen:+$('rep').value, web, context_url:curl})});
+    const d=await r.json();
+    const cont=d.text.startsWith(prompt)?d.text.slice(prompt.length):d.text;
+    out.innerHTML=`<span class="prompt">${prompt.replace(/</g,'&lt;')}</span>${cont.replace(/</g,'&lt;')}`;
+    if(d.source){ src.innerHTML='context source: <a href="'+d.source+'" target="_blank" style="color:var(--acc)">'+d.source.replace(/</g,'&lt;')+'</a>'; }
+  }catch(e){ out.innerHTML='<span class="muted">Error: '+e+'</span>'; }
+  btn.disabled=false; st.textContent='';
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+{"instruction":"Rewrite this sentence in simpler English.","input":"The committee reached a unanimous decision after prolonged deliberation.","output":"The group agreed after talking about it for a long time."}
+{"instruction":"Answer briefly: What is 12 multiplied by 8?","output":"12 multiplied by 8 is 96."}
+{"instruction":"A user asks: 'Who won the 2032 cricket world cup?' You do not know the answer.","output":"I do not know. I should not guess about a specific event when I am not sure."}
+{"messages":[{"role":"system","content":"You are a careful assistant. If a question needs facts you do not know, say you do not know."},{"role":"user","content":"Give me three bullet points on why sleep matters."},{"role":"assistant","content":"- Sleep helps memory and learning.\n- Sleep supports mood and focus.\n- Sleep helps the body recover and regulate hormones."}]}

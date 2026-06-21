@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model checkpoints (large binaries, regenerate via training scripts)
+*.pt
+*.pth
+*.ckpt
+
+# Auto-downloaded raw datasets (re-fetched by code/build_full_dataset.py)
+data/raw/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

@@ -1,0 +1,173 @@
+W0617 17:55:47.611000 4090220 torch/distributed/run.py:793] 
+W0617 17:55:47.611000 4090220 torch/distributed/run.py:793] *****************************************
+W0617 17:55:47.611000 4090220 torch/distributed/run.py:793] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0617 17:55:47.611000 4090220 torch/distributed/run.py:793] *****************************************
+[17:55:56] === Phase 3 Multi-Channel EEG Pre-calibration === cortex_regions=2 device=cuda:0
+[17:56:01] synapses 71.5M | micro_epochs 32 | signal_accum 8 | max_pulses 1335 | target 0.70B microvolts
+[17:56:05] initiating EEG calibration protocol
+[17:56:09] pulse 0/1335 | NOISE_VAL 12.3390 | 0.1 min
+[17:56:27] pulse 0/1335 | signal_loss 12.3373 | plasticity 0.008 | |amp| 57.50 | 0.00B microvolts | 23624 Hz/s
+[17:57:26] pulse 10/1335 | signal_loss 9.2181 | plasticity 0.086 | |amp| 22.70 | 0.01B microvolts | 70802 Hz/s
+[17:58:19] pulse 20/1335 | signal_loss 7.6963 | plasticity 0.164 | |amp| 26.53 | 0.01B microvolts | 82280 Hz/s
+[17:59:11] pulse 30/1335 | signal_loss 6.9231 | plasticity 0.242 | |amp| 11.86 | 0.02B microvolts | 87217 Hz/s
+[18:00:19] pulse 40/1335 | signal_loss 6.3854 | plasticity 0.320 | |amp| 4.12 | 0.02B microvolts | 84677 Hz/s
+[18:01:31] pulse 50/1335 | NOISE_VAL 6.2739 | 5.4 min
+[18:01:34] pulse 50/1335 | signal_loss 6.2892 | plasticity 0.398 | |amp| 2.59 | 0.03B microvolts | 81345 Hz/s
+[18:02:16] pulse 60/1335 | signal_loss 6.0993 | plasticity 0.477 | |amp| 1.88 | 0.03B microvolts | 86299 Hz/s
+[18:03:05] pulse 70/1335 | signal_loss 5.8215 | plasticity 0.555 | |amp| 2.45 | 0.04B microvolts | 88634 Hz/s
+[18:04:01] pulse 80/1335 | signal_loss 5.6323 | plasticity 0.633 | |amp| 1.51 | 0.04B microvolts | 89181 Hz/s
+[18:04:29] pulse 90/1335 | signal_loss 5.4244 | plasticity 0.711 | |amp| 1.26 | 0.05B microvolts | 94592 Hz/s
+[18:04:51] pulse 100/1335 | NOISE_VAL 5.4257 | 8.8 min
+[18:04:53] pulse 100/1335 | signal_loss 5.4812 | plasticity 0.789 | |amp| 0.94 | 0.05B microvolts | 100365 Hz/s
+[18:05:14] pulse 110/1335 | signal_loss 5.2392 | plasticity 0.867 | |amp| 0.93 | 0.06B microvolts | 106077 Hz/s
+[18:05:35] pulse 120/1335 | signal_loss 5.0855 | plasticity 0.945 | |amp| 1.17 | 0.06B microvolts | 111368 Hz/s
+[18:05:55] pulse 130/1335 | signal_loss 4.9695 | plasticity 1.000 | |amp| 0.78 | 0.07B microvolts | 116319 Hz/s
+[18:06:17] pulse 140/1335 | signal_loss 5.1202 | plasticity 1.000 | |amp| 0.81 | 0.07B microvolts | 120885 Hz/s
+[18:06:41] pulse 150/1335 | NOISE_VAL 4.8926 | 10.6 min
+[18:06:44] pulse 150/1335 | signal_loss 4.9174 | plasticity 0.999 | |amp| 0.62 | 0.08B microvolts | 123906 Hz/s
+[18:07:14] pulse 160/1335 | signal_loss 4.6989 | plasticity 0.998 | |amp| 0.60 | 0.08B microvolts | 126154 Hz/s
+[18:07:44] pulse 170/1335 | signal_loss 4.6386 | plasticity 0.997 | |amp| 0.52 | 0.09B microvolts | 128253 Hz/s
+[18:08:13] pulse 180/1335 | signal_loss 4.4641 | plasticity 0.995 | |amp| 0.47 | 0.09B microvolts | 130283 Hz/s
+[18:08:44] pulse 190/1335 | signal_loss 4.6923 | plasticity 0.994 | |amp| 0.54 | 0.10B microvolts | 132004 Hz/s
+[18:09:14] pulse 200/1335 | NOISE_VAL 4.5551 | 13.2 min
+[18:09:17] pulse 200/1335 | signal_loss 4.5065 | plasticity 0.991 | |amp| 0.44 | 0.11B microvolts | 133019 Hz/s
+[18:09:47] pulse 210/1335 | signal_loss 4.4595 | plasticity 0.989 | |amp| 0.51 | 0.11B microvolts | 134621 Hz/s
+[18:10:17] pulse 220/1335 | signal_loss 4.3523 | plasticity 0.986 | |amp| 0.42 | 0.12B microvolts | 135921 Hz/s
+[18:10:47] pulse 230/1335 | signal_loss 4.2660 | plasticity 0.982 | |amp| 0.51 | 0.12B microvolts | 137245 Hz/s
+[18:11:17] pulse 240/1335 | signal_loss 4.4128 | plasticity 0.979 | |amp| 0.44 | 0.13B microvolts | 138527 Hz/s
+[18:11:47] pulse 250/1335 | NOISE_VAL 4.2949 | 15.7 min
+[18:11:49] pulse 250/1335 | signal_loss 4.2932 | plasticity 0.975 | |amp| 0.39 | 0.13B microvolts | 139348 Hz/s
+[18:12:20] pulse 260/1335 | signal_loss 4.2467 | plasticity 0.971 | |amp| 0.47 | 0.14B microvolts | 140419 Hz/s
+[18:12:59] pulse 270/1335 | signal_loss 4.0768 | plasticity 0.966 | |amp| 0.36 | 0.14B microvolts | 140152 Hz/s
+[18:13:29] pulse 280/1335 | signal_loss 4.2551 | plasticity 0.961 | |amp| 0.40 | 0.15B microvolts | 141127 Hz/s
+[18:14:00] pulse 290/1335 | signal_loss 4.1318 | plasticity 0.956 | |amp| 0.33 | 0.15B microvolts | 141951 Hz/s
+[18:14:30] pulse 300/1335 | NOISE_VAL 4.1293 | 18.4 min
+[18:14:33] pulse 300/1335 | signal_loss 4.1469 | plasticity 0.951 | |amp| 0.34 | 0.16B microvolts | 142426 Hz/s
+[18:15:03] pulse 310/1335 | signal_loss 4.0538 | plasticity 0.945 | |amp| 0.29 | 0.16B microvolts | 143251 Hz/s
+[18:15:34] pulse 320/1335 | signal_loss 3.8911 | plasticity 0.939 | |amp| 0.28 | 0.17B microvolts | 144009 Hz/s
+[18:16:05] pulse 330/1335 | signal_loss 4.1041 | plasticity 0.932 | |amp| 0.29 | 0.17B microvolts | 144675 Hz/s
+[18:16:36] pulse 340/1335 | signal_loss 4.1081 | plasticity 0.926 | |amp| 0.27 | 0.18B microvolts | 145275 Hz/s
+[18:17:07] pulse 350/1335 | NOISE_VAL 4.0188 | 21.0 min
+[18:17:11] pulse 350/1335 | signal_loss 4.0044 | plasticity 0.919 | |amp| 0.25 | 0.18B microvolts | 145416 Hz/s
+[18:17:42] pulse 360/1335 | signal_loss 3.8606 | plasticity 0.912 | |amp| 0.24 | 0.19B microvolts | 145886 Hz/s
+[18:18:16] pulse 370/1335 | signal_loss 3.8969 | plasticity 0.904 | |amp| 0.27 | 0.19B microvolts | 146137 Hz/s
+[18:18:52] pulse 380/1335 | signal_loss 3.9257 | plasticity 0.896 | |amp| 0.24 | 0.20B microvolts | 146090 Hz/s
+[18:19:22] pulse 390/1335 | signal_loss 3.9541 | plasticity 0.888 | |amp| 0.22 | 0.20B microvolts | 146755 Hz/s
+[18:20:05] pulse 400/1335 | NOISE_VAL 3.9357 | 24.0 min
+[18:20:09] pulse 400/1335 | signal_loss 3.9102 | plasticity 0.880 | |amp| 0.22 | 0.21B microvolts | 145563 Hz/s
+[18:20:54] pulse 410/1335 | signal_loss 3.8368 | plasticity 0.871 | |amp| 0.22 | 0.22B microvolts | 144680 Hz/s
+[18:21:33] pulse 420/1335 | signal_loss 3.9293 | plasticity 0.862 | |amp| 0.20 | 0.22B microvolts | 144448 Hz/s
+[18:22:03] pulse 430/1335 | signal_loss 3.9205 | plasticity 0.853 | |amp| 0.21 | 0.23B microvolts | 145049 Hz/s
+[18:22:33] pulse 440/1335 | signal_loss 3.7287 | plasticity 0.844 | |amp| 0.17 | 0.23B microvolts | 145613 Hz/s
+[18:23:03] pulse 450/1335 | NOISE_VAL 3.8744 | 27.0 min
+[18:23:07] pulse 450/1335 | signal_loss 3.7977 | plasticity 0.834 | |amp| 0.20 | 0.24B microvolts | 145826 Hz/s
+[18:23:37] pulse 460/1335 | signal_loss 3.7303 | plasticity 0.825 | |amp| 0.19 | 0.24B microvolts | 146350 Hz/s
+[18:24:08] pulse 470/1335 | signal_loss 3.8598 | plasticity 0.815 | |amp| 0.21 | 0.25B microvolts | 146751 Hz/s
+[18:24:38] pulse 480/1335 | signal_loss 3.8420 | plasticity 0.804 | |amp| 0.16 | 0.25B microvolts | 147231 Hz/s
+[18:25:07] pulse 490/1335 | signal_loss 3.7725 | plasticity 0.794 | |amp| 0.18 | 0.26B microvolts | 147738 Hz/s
+[18:25:37] pulse 500/1335 | NOISE_VAL 3.8158 | 29.5 min
+[18:25:37] brain-state snapshot @ pulse 500
+[18:25:39] pulse 500/1335 | signal_loss 3.7679 | plasticity 0.783 | |amp| 0.19 | 0.26B microvolts | 148029 Hz/s
+[18:26:10] pulse 510/1335 | signal_loss 3.7538 | plasticity 0.773 | |amp| 0.19 | 0.27B microvolts | 148460 Hz/s
+[18:27:06] pulse 520/1335 | signal_loss 3.8049 | plasticity 0.762 | |amp| 0.18 | 0.27B microvolts | 146820 Hz/s
+[18:28:05] pulse 530/1335 | signal_loss 3.7588 | plasticity 0.750 | |amp| 0.15 | 0.28B microvolts | 145009 Hz/s
+[18:29:02] pulse 540/1335 | signal_loss 3.6698 | plasticity 0.739 | |amp| 0.17 | 0.28B microvolts | 143455 Hz/s
+[18:30:00] pulse 550/1335 | NOISE_VAL 3.7719 | 33.9 min
+[18:30:05] pulse 550/1335 | signal_loss 3.6620 | plasticity 0.728 | |amp| 0.16 | 0.29B microvolts | 141641 Hz/s
+[18:31:11] pulse 560/1335 | signal_loss 3.8349 | plasticity 0.716 | |amp| 0.16 | 0.29B microvolts | 139666 Hz/s
+[18:31:54] pulse 570/1335 | signal_loss 3.7727 | plasticity 0.704 | |amp| 0.14 | 0.30B microvolts | 139285 Hz/s
+[18:32:25] pulse 580/1335 | signal_loss 3.7365 | plasticity 0.692 | |amp| 0.17 | 0.30B microvolts | 139726 Hz/s
+[18:32:55] pulse 590/1335 | signal_loss 3.7372 | plasticity 0.680 | |amp| 0.15 | 0.31B microvolts | 140196 Hz/s
+[18:33:25] pulse 600/1335 | NOISE_VAL 3.7353 | 37.3 min
+[18:33:27] pulse 600/1335 | signal_loss 3.6101 | plasticity 0.668 | |amp| 0.13 | 0.32B microvolts | 140519 Hz/s
+[18:33:58] pulse 610/1335 | signal_loss 3.6909 | plasticity 0.655 | |amp| 0.14 | 0.32B microvolts | 140956 Hz/s
+[18:34:28] pulse 620/1335 | signal_loss 3.7343 | plasticity 0.643 | |amp| 0.15 | 0.33B microvolts | 141367 Hz/s
+[18:34:59] pulse 630/1335 | signal_loss 3.6782 | plasticity 0.631 | |amp| 0.14 | 0.33B microvolts | 141764 Hz/s
+[18:35:29] pulse 640/1335 | signal_loss 3.6122 | plasticity 0.618 | |amp| 0.16 | 0.34B microvolts | 142179 Hz/s
+[18:35:59] pulse 650/1335 | NOISE_VAL 3.7059 | 39.9 min
+[18:36:01] pulse 650/1335 | signal_loss 3.6954 | plasticity 0.605 | |amp| 0.15 | 0.34B microvolts | 142423 Hz/s
+[18:36:31] pulse 660/1335 | signal_loss 3.6593 | plasticity 0.593 | |amp| 0.15 | 0.35B microvolts | 142856 Hz/s
+[18:37:01] pulse 670/1335 | signal_loss 3.6235 | plasticity 0.580 | |amp| 0.14 | 0.35B microvolts | 143221 Hz/s
+[18:37:31] pulse 680/1335 | signal_loss 3.6658 | plasticity 0.567 | |amp| 0.13 | 0.36B microvolts | 143602 Hz/s
+[18:38:03] pulse 690/1335 | signal_loss 3.6051 | plasticity 0.554 | |amp| 0.15 | 0.36B microvolts | 143862 Hz/s
+[18:38:37] pulse 700/1335 | NOISE_VAL 3.6645 | 42.5 min
+[18:38:41] pulse 700/1335 | signal_loss 3.6895 | plasticity 0.541 | |amp| 0.15 | 0.37B microvolts | 143787 Hz/s
+[18:39:15] pulse 710/1335 | signal_loss 3.6687 | plasticity 0.528 | |amp| 0.13 | 0.37B microvolts | 143905 Hz/s
+[18:39:49] pulse 720/1335 | signal_loss 3.6523 | plasticity 0.515 | |amp| 0.13 | 0.38B microvolts | 144085 Hz/s
+[18:40:21] pulse 730/1335 | signal_loss 3.6395 | plasticity 0.502 | |amp| 0.12 | 0.38B microvolts | 144300 Hz/s
+[18:40:54] pulse 740/1335 | signal_loss 3.5328 | plasticity 0.489 | |amp| 0.12 | 0.39B microvolts | 144470 Hz/s
+[18:41:27] pulse 750/1335 | NOISE_VAL 3.6343 | 45.4 min
+[18:41:32] pulse 750/1335 | signal_loss 3.7081 | plasticity 0.476 | |amp| 0.11 | 0.39B microvolts | 144397 Hz/s
+[18:42:27] pulse 760/1335 | signal_loss 3.6425 | plasticity 0.463 | |amp| 0.12 | 0.40B microvolts | 143400 Hz/s
+[18:43:16] pulse 770/1335 | signal_loss 3.6972 | plasticity 0.450 | |amp| 0.11 | 0.40B microvolts | 142777 Hz/s
+[18:43:53] pulse 780/1335 | signal_loss 3.5276 | plasticity 0.437 | |amp| 0.11 | 0.41B microvolts | 142788 Hz/s
+[18:44:31] pulse 790/1335 | signal_loss 3.5786 | plasticity 0.424 | |amp| 0.11 | 0.41B microvolts | 142712 Hz/s
+[18:45:07] pulse 800/1335 | NOISE_VAL 3.6092 | 49.0 min
+[18:45:10] pulse 800/1335 | signal_loss 3.6252 | plasticity 0.411 | |amp| 0.11 | 0.42B microvolts | 142620 Hz/s
+[18:45:49] pulse 810/1335 | signal_loss 3.6408 | plasticity 0.399 | |amp| 0.11 | 0.43B microvolts | 142500 Hz/s
+[18:46:20] pulse 820/1335 | signal_loss 3.5993 | plasticity 0.386 | |amp| 0.10 | 0.43B microvolts | 142763 Hz/s
+[18:46:52] pulse 830/1335 | signal_loss 3.4534 | plasticity 0.373 | |amp| 0.10 | 0.44B microvolts | 143000 Hz/s
+[18:47:33] pulse 840/1335 | signal_loss 3.6052 | plasticity 0.361 | |amp| 0.10 | 0.44B microvolts | 142788 Hz/s
+[18:48:22] pulse 850/1335 | NOISE_VAL 3.5855 | 52.3 min
+[18:48:25] pulse 850/1335 | signal_loss 3.6239 | plasticity 0.348 | |amp| 0.11 | 0.45B microvolts | 142082 Hz/s
+[18:49:01] pulse 860/1335 | signal_loss 3.5932 | plasticity 0.336 | |amp| 0.10 | 0.45B microvolts | 142129 Hz/s
+[18:49:38] pulse 870/1335 | signal_loss 3.4685 | plasticity 0.324 | |amp| 0.10 | 0.46B microvolts | 142139 Hz/s
+[18:50:10] pulse 880/1335 | signal_loss 3.4859 | plasticity 0.312 | |amp| 0.13 | 0.46B microvolts | 142337 Hz/s
+[18:50:46] pulse 890/1335 | signal_loss 3.5692 | plasticity 0.300 | |amp| 0.09 | 0.47B microvolts | 142389 Hz/s
+[18:51:20] pulse 900/1335 | NOISE_VAL 3.5660 | 55.2 min
+[18:51:23] pulse 900/1335 | signal_loss 3.6252 | plasticity 0.288 | |amp| 0.09 | 0.47B microvolts | 142370 Hz/s
+[18:51:59] pulse 910/1335 | signal_loss 3.5307 | plasticity 0.276 | |amp| 0.10 | 0.48B microvolts | 142392 Hz/s
+[18:52:36] pulse 920/1335 | signal_loss 3.4071 | plasticity 0.264 | |amp| 0.09 | 0.48B microvolts | 142415 Hz/s
+[18:53:25] pulse 930/1335 | signal_loss 3.5384 | plasticity 0.253 | |amp| 0.09 | 0.49B microvolts | 141889 Hz/s
+[18:54:29] pulse 940/1335 | signal_loss 3.5671 | plasticity 0.242 | |amp| 0.10 | 0.49B microvolts | 140789 Hz/s
+[18:55:54] pulse 950/1335 | NOISE_VAL 3.5483 | 59.8 min
+[18:56:03] pulse 950/1335 | signal_loss 3.5947 | plasticity 0.231 | |amp| 0.09 | 0.50B microvolts | 138573 Hz/s
+[18:57:51] pulse 960/1335 | signal_loss 3.5580 | plasticity 0.220 | |amp| 0.10 | 0.50B microvolts | 135949 Hz/s
+[18:58:33] pulse 970/1335 | signal_loss 3.4760 | plasticity 0.209 | |amp| 0.09 | 0.51B microvolts | 135846 Hz/s
+[18:59:21] pulse 980/1335 | signal_loss 3.5975 | plasticity 0.199 | |amp| 0.09 | 0.51B microvolts | 135481 Hz/s
+[19:00:06] pulse 990/1335 | signal_loss 3.5933 | plasticity 0.188 | |amp| 0.09 | 0.52B microvolts | 135254 Hz/s
+[19:00:52] pulse 1000/1335 | NOISE_VAL 3.5327 | 64.8 min
+[19:00:52] brain-state snapshot @ pulse 1000
+[19:00:55] pulse 1000/1335 | signal_loss 3.4341 | plasticity 0.178 | |amp| 0.10 | 0.52B microvolts | 134912 Hz/s
+[19:01:53] pulse 1010/1335 | signal_loss 3.4020 | plasticity 0.168 | |amp| 0.09 | 0.53B microvolts | 134266 Hz/s
+[19:02:36] pulse 1020/1335 | signal_loss 3.5810 | plasticity 0.159 | |amp| 0.09 | 0.54B microvolts | 134133 Hz/s
+[19:03:08] pulse 1030/1335 | signal_loss 3.5548 | plasticity 0.149 | |amp| 0.09 | 0.54B microvolts | 134380 Hz/s
+[19:03:39] pulse 1040/1335 | signal_loss 3.4959 | plasticity 0.140 | |amp| 0.09 | 0.55B microvolts | 134637 Hz/s
+[19:04:09] pulse 1050/1335 | NOISE_VAL 3.5208 | 68.1 min
+[19:04:12] pulse 1050/1335 | signal_loss 3.5477 | plasticity 0.131 | |amp| 0.09 | 0.55B microvolts | 134825 Hz/s
+[19:04:43] pulse 1060/1335 | signal_loss 3.4473 | plasticity 0.123 | |amp| 0.10 | 0.56B microvolts | 135085 Hz/s
+[19:05:14] pulse 1070/1335 | signal_loss 3.5669 | plasticity 0.114 | |amp| 0.09 | 0.56B microvolts | 135346 Hz/s
+[19:05:48] pulse 1080/1335 | signal_loss 3.5119 | plasticity 0.106 | |amp| 0.08 | 0.57B microvolts | 135497 Hz/s
+[19:06:22] pulse 1090/1335 | signal_loss 3.6113 | plasticity 0.098 | |amp| 0.09 | 0.57B microvolts | 135651 Hz/s
+[19:06:55] pulse 1100/1335 | NOISE_VAL 3.5108 | 70.8 min
+[19:06:57] pulse 1100/1335 | signal_loss 3.3871 | plasticity 0.091 | |amp| 0.08 | 0.58B microvolts | 135750 Hz/s
+[19:07:27] pulse 1110/1335 | signal_loss 3.4007 | plasticity 0.083 | |amp| 0.09 | 0.58B microvolts | 136020 Hz/s
+[19:07:59] pulse 1120/1335 | signal_loss 3.5583 | plasticity 0.076 | |amp| 0.09 | 0.59B microvolts | 136253 Hz/s
+[19:08:28] pulse 1130/1335 | signal_loss 3.5508 | plasticity 0.070 | |amp| 0.08 | 0.59B microvolts | 136525 Hz/s
+[19:09:02] pulse 1140/1335 | signal_loss 3.5746 | plasticity 0.063 | |amp| 0.09 | 0.60B microvolts | 136662 Hz/s
+[19:09:33] pulse 1150/1335 | NOISE_VAL 3.5027 | 73.5 min
+[19:09:36] pulse 1150/1335 | signal_loss 3.3400 | plasticity 0.057 | |amp| 0.08 | 0.60B microvolts | 136805 Hz/s
+[19:10:06] pulse 1160/1335 | signal_loss 3.5016 | plasticity 0.051 | |amp| 0.09 | 0.61B microvolts | 137057 Hz/s
+[19:10:37] pulse 1170/1335 | signal_loss 3.5584 | plasticity 0.045 | |amp| 0.09 | 0.61B microvolts | 137292 Hz/s
+[19:11:08] pulse 1180/1335 | signal_loss 3.5551 | plasticity 0.040 | |amp| 0.09 | 0.62B microvolts | 137501 Hz/s
+[19:11:58] pulse 1190/1335 | signal_loss 3.4799 | plasticity 0.035 | |amp| 0.08 | 0.62B microvolts | 137162 Hz/s
+[19:12:50] pulse 1200/1335 | NOISE_VAL 3.4967 | 76.8 min
+[19:12:53] pulse 1200/1335 | signal_loss 3.3196 | plasticity 0.031 | |amp| 0.09 | 0.63B microvolts | 136641 Hz/s
+[19:14:04] pulse 1210/1335 | signal_loss 3.5126 | plasticity 0.026 | |amp| 0.09 | 0.63B microvolts | 135709 Hz/s
+[19:14:42] pulse 1220/1335 | signal_loss 3.4904 | plasticity 0.022 | |amp| 0.09 | 0.64B microvolts | 135718 Hz/s
+[19:15:11] pulse 1230/1335 | signal_loss 3.4521 | plasticity 0.019 | |amp| 0.08 | 0.65B microvolts | 135987 Hz/s
+[19:15:40] pulse 1240/1335 | signal_loss 3.4764 | plasticity 0.015 | |amp| 0.08 | 0.65B microvolts | 136252 Hz/s
+[19:16:10] pulse 1250/1335 | NOISE_VAL 3.4933 | 80.1 min
+[19:16:13] pulse 1250/1335 | signal_loss 3.3839 | plasticity 0.012 | |amp| 0.08 | 0.66B microvolts | 136408 Hz/s
+[19:16:43] pulse 1260/1335 | signal_loss 3.5336 | plasticity 0.009 | |amp| 0.09 | 0.66B microvolts | 136650 Hz/s
+[19:17:13] pulse 1270/1335 | signal_loss 3.4304 | plasticity 0.007 | |amp| 0.08 | 0.67B microvolts | 136890 Hz/s
+[19:17:43] pulse 1280/1335 | signal_loss 3.3658 | plasticity 0.005 | |amp| 0.08 | 0.67B microvolts | 137119 Hz/s
+[19:18:12] pulse 1290/1335 | signal_loss 3.3704 | plasticity 0.003 | |amp| 0.08 | 0.68B microvolts | 137373 Hz/s
+[19:18:42] pulse 1300/1335 | NOISE_VAL 3.4915 | 82.6 min
+[19:18:45] pulse 1300/1335 | signal_loss 3.3725 | plasticity 0.002 | |amp| 0.09 | 0.68B microvolts | 137511 Hz/s
+[19:19:15] pulse 1310/1335 | signal_loss 3.5443 | plasticity 0.001 | |amp| 0.09 | 0.69B microvolts | 137738 Hz/s
+[19:19:46] pulse 1320/1335 | signal_loss 3.5753 | plasticity 0.000 | |amp| 0.08 | 0.69B microvolts | 137934 Hz/s
+[19:20:16] pulse 1330/1335 | signal_loss 3.4561 | plasticity 0.000 | |amp| 0.08 | 0.70B microvolts | 138153 Hz/s
+[19:20:31] pulse 1335/1335 | NOISE_VAL 3.4913 | 84.4 min
+[19:20:31] brain-state snapshot @ pulse 1335
+[19:20:31] Phase 3 EEG calibration sequence complete.

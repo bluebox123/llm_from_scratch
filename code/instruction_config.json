@@ -1,0 +1,20 @@
+{
+  "base_ckpt": "../ckpt.pt",
+  "train_jsonl": "../data/instruct_train.jsonl",
+  "val_jsonl": "../data/instruct_val.jsonl",
+  "out_ckpt": "../ckpt_instruct.pt",
+  "seq_len": 512,
+  "batch_size": 4,
+  "grad_accum": 8,
+  "epochs": 3.0,
+  "lr": 0.0001,
+  "min_lr": 0.00001,
+  "warmup_steps": 100,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "eval_every": 100,
+  "save_every": 200,
+  "log_every": 10,
+  "lm_mix_ratio": 0.1,
+  "system_prompt": "You are a helpful, concise assistant. If you are unsure, say you do not know instead of making up facts."
+}
